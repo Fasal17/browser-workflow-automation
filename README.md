@@ -50,3 +50,8 @@ This was built as a **first automation project** to understand:
 The project helped gain basic automation skills that can be expanded into larger RPA (Robotic Process Automation) workflows in the future.
 
 ---
+
+
+## Safety and limitations
+
+Use this script only with websites and desktop sessions you are authorized to automate. It currently uses predefined browser actions and window titles, so behavior can vary by operating system, browser, display scaling, and timing. Review and adapt the script before running it, and do not use it to bypass access controls or automate actions that require a person's approval.
